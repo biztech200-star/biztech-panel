@@ -110,7 +110,7 @@ const cookieFlags = '; HttpOnly; Secure; SameSite=Strict; Path=/';
 http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x');
-    const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+    const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',').pop().trim();
 
     if (req.method === 'GET' && ['/logo.png', '/app.js', '/style.css'].includes(url.pathname)) return serveFile(res, url.pathname.slice(1));
 
