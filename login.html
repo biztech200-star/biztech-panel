@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>כניסה · פניות BizTech</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="login">
+<main class="box">
+  <img src="/logo.png" alt="BizTech" class="logo">
+  <h1>פניות שמחכות לי</h1>
+  <form method="post" action="/login">
+    <label for="password">סיסמה</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
+    <button type="submit">כניסה</button>
+  </form>
+  <p class="err" id="err" hidden></p>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

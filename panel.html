@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>פניות שמחכות לי · BizTech</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="panel">
+<header>
+  <img src="/logo.png" alt="BizTech" class="logo small">
+  <div class="title">
+    <h1>פניות שמחכות לי</h1>
+    <p id="count">טוען…</p>
+  </div>
+  <div class="actions">
+    <button id="refresh" class="ghost">רענון</button>
+    <form method="post" action="/logout"><button class="ghost">יציאה</button></form>
+  </div>
+</header>
+<main id="list" aria-live="polite"></main>
+<p class="foot">הפניות מגיעות מהסוכן בצ'אט. "טיפלתי" מסמן את המשימה כבוצעה בפייפדרייב (אפשר להחזיר אותה שם).</p>
+<script src="/app.js"></script>
+</body>
+</html>
